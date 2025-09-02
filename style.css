@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0e263e;
+  padding: 20px;
+}
+
+.container {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.container input {
+  width: 60%;
+  margin-bottom: 20px;
+}
+
+.parent {
+  border-radius: 10px;
+  width: 60%;
+}
+
+.list-group {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  background-color: white;
+}
+
+.span-group-item {
+  margin-bottom: 10px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  user-select: none;
+}
+
+.purchased {
+  text-decoration: line-through;
+}
+
+.trash-icon {
+  cursor: pointer;
+  margin-left: 10px;
+  color: red;
+  margin: auto 10px;
+}
